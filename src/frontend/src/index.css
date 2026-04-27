@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Bricolage Grotesque";
+    --font-body: "DM Sans";
+    --font-mono: monospace;
+    --radius: 0.875rem;
+
+    --background: 0.98 0.008 75;
+    --foreground: 0.16 0.025 25;
+    --card: 1.0 0.004 75;
+    --card-foreground: 0.16 0.025 25;
+    --popover: 1.0 0.004 75;
+    --popover-foreground: 0.16 0.025 25;
+
+    --primary: 0.52 0.28 20;
+    --primary-foreground: 0.98 0.004 20;
+
+    --secondary: 0.48 0.22 280;
+    --secondary-foreground: 0.98 0.004 280;
+    --muted: 0.93 0.01 75;
+    --muted-foreground: 0.48 0.02 75;
+
+    --accent: 0.48 0.22 280;
+    --accent-foreground: 0.98 0.004 280;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0.004 25;
+
+    --border: 0.89 0.008 75;
+    --input: 0.89 0.008 75;
+    --ring: 0.52 0.28 20;
+
+    --chart-1: 0.52 0.28 20;
+    --chart-2: 0.48 0.22 280;
+    --chart-3: 0.65 0.18 145;
+    --chart-4: 0.72 0.15 85;
+    --chart-5: 0.6 0.18 150;
+
+    --sidebar: 0.98 0.008 75;
+    --sidebar-foreground: 0.16 0.025 25;
+    --sidebar-primary: 0.52 0.28 20;
+    --sidebar-primary-foreground: 0.98 0.004 20;
+    --sidebar-accent: 0.48 0.22 280;
+    --sidebar-accent-foreground: 0.98 0.004 280;
+    --sidebar-border: 0.89 0.008 75;
+    --sidebar-ring: 0.52 0.28 20;
+  }
+
+  .dark {
+    --background: 0.14 0.015 50;
+    --foreground: 0.92 0.01 60;
+    --card: 0.18 0.018 50;
+    --card-foreground: 0.92 0.01 60;
+    --popover: 0.18 0.018 50;
+    --popover-foreground: 0.92 0.01 60;
+
+    --primary: 0.68 0.25 20;
+    --primary-foreground: 0.98 0.004 20;
+
+    --secondary: 0.62 0.22 280;
+    --secondary-foreground: 0.92 0.01 280;
+    --muted: 0.22 0.02 50;
+    --muted-foreground: 0.52 0.012 55;
+
+    --accent: 0.62 0.22 280;
+    --accent-foreground: 0.92 0.01 280;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.92 0.01 25;
+
+    --border: 0.28 0.02 50;
+    --input: 0.28 0.02 50;
+    --ring: 0.68 0.25 20;
+
+    --chart-1: 0.68 0.25 20;
+    --chart-2: 0.62 0.22 280;
+    --chart-3: 0.65 0.18 145;
+    --chart-4: 0.72 0.15 85;
+    --chart-5: 0.6 0.16 150;
+
+    --sidebar: 0.18 0.018 50;
+    --sidebar-foreground: 0.92 0.01 60;
+    --sidebar-primary: 0.68 0.25 20;
+    --sidebar-primary-foreground: 0.98 0.004 20;
+    --sidebar-accent: 0.62 0.22 280;
+    --sidebar-accent-foreground: 0.92 0.01 280;
+    --sidebar-border: 0.28 0.02 50;
+    --sidebar-ring: 0.68 0.25 20;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .shadow-card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+}
